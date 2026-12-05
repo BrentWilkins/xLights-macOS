@@ -38,16 +38,16 @@ changes.
 
 Option 2: Build dependencies yourself
 --------------------------------------
-Clone the xLights-macOS-dependencies repository and run build.sh to compile all
+Clone the xLights-dependencies repository and run build.sh to compile all
 dependencies locally:
 
-  git clone https://github.com/xLightsSequencer/xLights-macOS-dependencies
-  cd xLights-macOS-dependencies
+  git clone https://github.com/xLightsSequencer/xLights-dependencies
+  cd xLights-dependencies
   ./build.sh
 
 Then either:
   - Symlink /opt/local to the build output:
-      sudo ln -sf /path/to/xLights-macOS-dependencies /opt/local
+      sudo ln -sf /path/to/xLights-dependencies /opt/local
   - Or install directly to /opt/local (see the repository README for details)
 
 When /opt/local/include/lualib.h exists, Xcode will use the local dependencies
